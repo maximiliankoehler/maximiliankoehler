@@ -5,13 +5,11 @@ M.Sc. student in Industrial Engineering & Management at KIT (Karlsruhe) and co-f
 ### Currently
 
 - Building **Crowdnio**, a ticketing and event marketing platform, live since December 2026
-- Market segmentation for sustainable financial products (seminar at KIT)
 
 ### Background
 
 - **Siemens Healthineers** (2026): Intern, Business Performance Controlling & Finance
 - **Daimler Truck** (2025): Intern, Process Mining with Celonis
-- Focus areas in my studies: Strategy & Organisation, Production Technology
 
 ### Tech
 
