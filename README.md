@@ -19,4 +19,4 @@ M.Sc. student in Industrial Engineering & Management at KIT (Karlsruhe) and co-f
 
 ### Off the keyboard
 
-Competitive 400 m hurdles athlete. Competed at World and European Junior Championships, bronze at the 2025 European U23 Championships (4×400 m relay).
+400 m hurdler · Competed at World & European Junior Championships · European U23 bronze 2025 (4×400 m relay)
